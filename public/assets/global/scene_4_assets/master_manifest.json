@@ -1,0 +1,41 @@
+[
+  {
+    "scene": 4,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_4_assets\\asset_00.png",
+    "contextual_rationale": "Here's the visual breakdown of your script, with an image generated for each beat:\n\n**Beat 1: Introduction to the Auction Sheet**\n\nVisual: A stylized, clean 3D isometric representation of a Japanese auction sheet. It should look like a premium, high-tech document, with abstract sections indicating different information areas (condition, ratings, damage diagram, inspector notes) but **no actual text**. The overall aesthetic is glossy and \"Apple-like.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 4,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_4_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Key Information on the Sheet**\n\nVisual: A close-up, 3D isometric infographic focusing on the different components mentioned: car condition, interior/exterior ratings, a damage diagram, and inspector notes. Each element should be represented by a distinct, clean icon or abstract shape, arranged neatly around a central, abstract car outline. Again, **no text**.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 4,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_4_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: Variation in Formats and Grading**\n\nVisual: Two distinct, slightly different 3D isometric auction sheets (similar to the first image, but with subtle variations in layout or abstract grading symbols). They should be positioned side-by-side or slightly overlapping, with subtle visual cues (e.g., a faint question mark or a subtle \"difference\" icon between them) to convey the idea of variation and slight differences in grading, but **no text**.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

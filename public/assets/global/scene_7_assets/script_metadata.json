@@ -1,0 +1,96 @@
+{
+    "scene": 7,
+    "total_duration": 51.548,
+    "sentences": [
+        {
+            "sentence": "Kaakano tulabe letters z’omu ndani ne ku bweru.",
+            "start_time": 0.0,
+            "end_time": 2.763,
+            "duration_seconds": 2.763
+        },
+        {
+            "sentence": "Auction sheets nyingi zikozesa A, B, C, D, ne E.",
+            "start_time": 2.763,
+            "end_time": 7.628,
+            "duration_seconds": 4.865
+        },
+        {
+            "sentence": "A ye esinga obulungi, ate E ye esinga obubi.",
+            "start_time": 7.628,
+            "end_time": 11.436,
+            "duration_seconds": 3.808
+        },
+        {
+            "sentence": "A kitegeeza kumpi mpya.",
+            "start_time": 11.436,
+            "end_time": 13.328,
+            "duration_seconds": 1.892
+        },
+        {
+            "sentence": "B kitegeeza wear ntono.",
+            "start_time": 13.328,
+            "end_time": 15.476,
+            "duration_seconds": 2.148
+        },
+        {
+            "sentence": "C kitegeeza wear ya average, era okweyambisa kwerabika.",
+            "start_time": 15.476,
+            "end_time": 19.934,
+            "duration_seconds": 4.458
+        },
+        {
+            "sentence": "D kitegeeza wear nnyingi, stains, tears, n’ewunya ennyo.",
+            "start_time": 19.934,
+            "end_time": 23.765,
+            "duration_seconds": 3.831
+        },
+        {
+            "sentence": "E kitegeeza condition mbi nnyo era eetaaga work nzito.",
+            "start_time": 23.765,
+            "end_time": 27.492,
+            "duration_seconds": 3.727
+        },
+        {
+            "sentence": "Trick eno.",
+            "start_time": 27.492,
+            "end_time": 28.502,
+            "duration_seconds": 1.01
+        },
+        {
+            "sentence": "Interior C ku mmotoka ya myaka kkumi n’ebiri eyinza okuba normal.",
+            "start_time": 28.502,
+            "end_time": 33.367,
+            "duration_seconds": 4.865
+        },
+        {
+            "sentence": "Naye interior C ku mmotoka ya myaka ebiri, awo waliwo story.",
+            "start_time": 33.367,
+            "end_time": 38.011,
+            "duration_seconds": 4.644
+        },
+        {
+            "sentence": "Emirundi mingi biva ku baana, sigala, spills, oba",
+            "start_time": 38.011,
+            "end_time": 42.353,
+            "duration_seconds": 4.342
+        },
+        {
+            "sentence": "hard use, era emirundi mingi bino byonna birabika mu notes.",
+            "start_time": 42.353,
+            "end_time": 46.695,
+            "duration_seconds": 4.342
+        },
+        {
+            "sentence": "Interior letter eyinza okuba important okusinga overall grade.",
+            "start_time": 46.695,
+            "end_time": 51.374,
+            "duration_seconds": 4.679
+        },
+        {
+            "sentence": "",
+            "start_time": 51.374,
+            "end_time": 51.548,
+            "duration_seconds": 0.174
+        }
+    ]
+}

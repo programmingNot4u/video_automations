@@ -1,0 +1,106 @@
+[
+  {
+    "scene": 11,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_11_assets\\asset_00.png",
+    "contextual_rationale": "Here's the breakdown of your script into visual beats, with an image generated for each, adhering to your specified style constraints:\n\n**Beat 1: Inspector Notes - The Truth**\n*Visual Idea:* A magnifying glass hovering over a stylized, abstract \"document\" or \"sheet\" with various small, distinct icons representing different issues (smoke, water, warning light, oil leak, etc.), emphasizing that the notes reveal the true condition.\n\n**Beat 2: Consequences of Ignoring Notes**\n*Visual Idea:* A car icon with question marks or warning symbols around it, and a large \"X\" or \"stop\" sign overlaying it, representing potential problems or changed decisions if notes are ignored.\n\n**Beat 3: Importance of Translation**\n*Visual Idea:* Two abstract \"document\" icons side-by-side. One is jumbled or unreadable, the other is clear and understandable, with a translation tool or a speech bubble icon bridging them, symbolizing the clarity translation brings.\n\n**Beat 4: Buying Blind Without Translation**\n*Visual Idea:* A stylized car icon with a blindfold over its \"eyes\" (headlights), or a person icon with a blindfold, reaching out towards a car, representing buying without full information.\n\n**Beat 5: Call to Action: Always Translate**\n*Visual Idea:* A prominent, clean icon of a speech bubble or a document with a \"check mark\" or \"affirmative\" symbol, reinforcing the command to always translate.\n\n**Beat 6: Bonus - Mileage Notes/Symbols**\n*Visual Idea:* A stylized odometer or mileage display icon, with an additional small icon next to it representing a \"note\" or \"symbol,\" highlighting the bonus information.\n\n**Beat 7: Double-Check Mileage History**\n*Visual Idea:* A magnifying glass hovering over a timeline or a series of odometer readings, with an arrow pointing to \"double-check\" or \"verify,\" emphasizing the need to scrutinize mileage history.\n\n---\nHere are your images:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_11_assets\\asset_01.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_11_assets\\asset_02.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_11_assets\\asset_03.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_11_assets\\asset_04.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_05",
+    "filename": "asset_05.png",
+    "filepath": "scene_11_assets\\asset_05.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_06",
+    "filename": "asset_06.png",
+    "filepath": "scene_11_assets\\asset_06.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 11,
+    "asset_id": "asset_07",
+    "filename": "asset_07.png",
+    "filepath": "scene_11_assets\\asset_07.png",
+    "contextual_rationale": "",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

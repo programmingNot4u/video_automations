@@ -1,0 +1,54 @@
+[
+  {
+    "scene": 3,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_3_assets\\asset_00.png",
+    "contextual_rationale": "Okay, I will break down the script into visual beats and generate a 3D isometric image for each, adhering to all your style constraints.\n\nHere is the first visual beat, representing the grades:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 3,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_3_assets\\asset_01.png",
+    "contextual_rationale": "Here is the second visual beat, representing the damage map codes:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 3,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_3_assets\\asset_02.png",
+    "contextual_rationale": "Here is the third visual beat, representing the combination of Grade, Map, and Notes:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 3,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_3_assets\\asset_03.png",
+    "contextual_rationale": "Here is the fourth visual beat, representing the checklist:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+{
+    "scene": 12,
+    "total_duration": 27.538,
+    "sentences": [
+        {
+            "sentence": "System eno quick: Overall grade: eri mu zone ki?",
+            "start_time": 0.0,
+            "end_time": 3.262,
+            "duration_seconds": 3.262
+        },
+        {
+            "sentence": "Interior/exterior letters: zikwatagana n’emyaka?",
+            "start_time": 3.262,
+            "end_time": 6.92,
+            "duration_seconds": 3.658
+        },
+        {
+            "sentence": "Damage map: noonya W, X/XX, S/C, era panels mmeka.",
+            "start_time": 6.92,
+            "end_time": 12.504,
+            "duration_seconds": 5.584
+        },
+        {
+            "sentence": "Inspector notes: noonya deal-breakers.",
+            "start_time": 12.504,
+            "end_time": 15.058,
+            "duration_seconds": 2.554
+        },
+        {
+            "sentence": "Photos: map ekwatagana n’by’olaba?",
+            "start_time": 15.058,
+            "end_time": 18.204,
+            "duration_seconds": 3.146
+        },
+        {
+            "sentence": "Bino bitaano bwe byonna bikwatagana, kuba safe emirundi mingi.",
+            "start_time": 18.204,
+            "end_time": 22.314,
+            "duration_seconds": 4.11
+        },
+        {
+            "sentence": "Bwe bitakwatagana… awo buyers bebatambulira mu mutego.",
+            "start_time": 22.314,
+            "end_time": 26.377,
+            "duration_seconds": 4.063
+        },
+        {
+            "sentence": "[PAUSE]",
+            "start_time": 26.377,
+            "end_time": 27.538,
+            "duration_seconds": 1.161
+        }
+    ]
+}

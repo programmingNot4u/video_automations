@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 10,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_10_assets\\asset_00.png",
+    "contextual_rationale": "Here's the visual breakdown of your script, with an image generated for each beat:\n\n**Beat 1: Grades that scare people (R, RA, A, 0)**\n\nVisual: A collection of stylized, glossy 3D blocks or cards, each with a single letter (R, RA, A, 0) prominently displayed. The 'R' and 'RA' blocks might have a subtle, almost imperceptible \"warning\" or \"caution\" icon integrated into their design, but without being overtly negative. The overall impression is clean and informative, not alarming.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 10,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_10_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Repair history, often accident repair, but meaning varies**\n\nVisual: A sleek, minimalist 3D car chassis or outline, with subtle, glowing blue areas indicating potential repair zones. Next to it, a question mark icon, also in the clean 3D style, suggesting variability or ambiguity. The car should look generic and modern.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 10,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_10_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: R or RA doesn't directly mean the car is bad.**\n\nVisual: The 'R' and 'RA' blocks from Beat 1, but this time with a subtle, positive checkmark or a \"not bad\" symbol overlaid or integrated, indicating reassurance. The overall composition should convey a sense of debunking a myth.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 10,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_10_assets\\asset_03.png",
+    "contextual_rationale": "**Beat 4: Read inspector notes, check damage map, understand what was repaired.**\n\nVisual: A composition of three distinct, clean 3D isometric elements:\n1.  A stylized document icon (for inspector notes).\n2.  A simplified car diagram with highlighted areas (for damage map).\n3.  A magnifying glass icon hovering over a generic mechanical part (for understanding repairs).\nAll elements should be in the consistent glossy, Apple-like aesthetic.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 10,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_10_assets\\asset_04.png",
+    "contextual_rationale": "**Beat 5: Practical rule: R or RA with X or XX in large visible areas, investigate further.**\n\nVisual: The 'R' and 'RA' blocks again, but this time paired with two 'X' blocks (or a single 'XX' block). These 'X' blocks should have a slightly more prominent \"warning\" feel than the initial 'R' and 'RA' blocks, perhaps with a subtle red glow or outline, but still within the clean aesthetic. A magnifying glass hovers over them, indicating investigation.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 10,
+    "asset_id": "asset_05",
+    "filename": "asset_05.png",
+    "filepath": "scene_10_assets\\asset_05.png",
+    "contextual_rationale": "**Beat 6: If repair story is clear and price is right, still a good purchase.**\n\nVisual: A balanced composition. On one side, a simple, clean 3D car icon with a subtle checkmark (representing a good purchase). On the other side, two balanced scales or a similar visual metaphor, with one side representing \"clear repair story\" (perhaps a document icon) and the other \"right price\" (perhaps a stylized coin or tag). The overall feeling is positive and resolved.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

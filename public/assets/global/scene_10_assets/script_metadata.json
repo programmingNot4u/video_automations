@@ -1,0 +1,54 @@
+{
+    "scene": 10,
+    "total_duration": 37.71,
+    "sentences": [
+        {
+            "sentence": "Kati grades ezitya abantu, R, RA, A, ne 0.",
+            "start_time": 0.0,
+            "end_time": 4.632,
+            "duration_seconds": 4.632
+        },
+        {
+            "sentence": "Zisinga okutegeeza repair history, emirundi mingi accident repair, naye amakulu gayinza okwawukana.",
+            "start_time": 4.632,
+            "end_time": 11.842,
+            "duration_seconds": 7.21
+        },
+        {
+            "sentence": "Amazima gali nti R oba RA tekitwala nti mmotoka mbi automatic.",
+            "start_time": 11.842,
+            "end_time": 16.335,
+            "duration_seconds": 4.493
+        },
+        {
+            "sentence": "Kitegeeza kino, soma notes, kebera damage map, otegeere bulungi kiki kyarepairibwa.",
+            "start_time": 16.335,
+            "end_time": 22.64,
+            "duration_seconds": 6.305
+        },
+        {
+            "sentence": "Practical rule y’eno.",
+            "start_time": 22.64,
+            "end_time": 24.265,
+            "duration_seconds": 1.625
+        },
+        {
+            "sentence": "Bw’olaba R oba RA nga zigattiddwa ku X oba XX mu bitundu ebirabika nga binene, verify nnyo.",
+            "start_time": 24.265,
+            "end_time": 30.999,
+            "duration_seconds": 6.734
+        },
+        {
+            "sentence": "Story y’okurepairibwa bw’eba clear, n’omuwendo guba mutufu, mmotoka esobola okuba smart buy.",
+            "start_time": 30.999,
+            "end_time": 37.501,
+            "duration_seconds": 6.502
+        },
+        {
+            "sentence": "",
+            "start_time": 37.501,
+            "end_time": 37.71,
+            "duration_seconds": 0.209
+        }
+    ]
+}

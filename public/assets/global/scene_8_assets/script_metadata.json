@@ -1,0 +1,270 @@
+{
+    "scene": 8,
+    "total_duration": 129.382,
+    "sentences": [
+        {
+            "sentence": "Kati gold yennyini, damage map, akafaananyi akatono k’emmotoka.",
+            "start_time": 0.0,
+            "end_time": 5.143,
+            "duration_seconds": 5.143
+        },
+        {
+            "sentence": "Wano inspector w’ateeka damage nga akozesa codes.",
+            "start_time": 5.143,
+            "end_time": 8.731,
+            "duration_seconds": 3.588
+        },
+        {
+            "sentence": "Engeri gye gikola eri nti, letter ekulaga type",
+            "start_time": 8.731,
+            "end_time": 12.817499999999999,
+            "duration_seconds": 4.086
+        },
+        {
+            "sentence": "ya damage, ate namba ekulaga obunene oba severity.",
+            "start_time": 12.817499999999999,
+            "end_time": 16.904,
+            "duration_seconds": 4.087
+        },
+        {
+            "sentence": "Mu systems nyingi, namba 1 batwala ng’ento, ate namba ennene zitegeeza damage mbi okusinga.",
+            "start_time": 16.904,
+            "end_time": 23.916,
+            "duration_seconds": 7.012
+        },
+        {
+            "sentence": "Zino ze core codes, kikulu nnyo okuzikarira.",
+            "start_time": 23.916,
+            "end_time": 27.283,
+            "duration_seconds": 3.367
+        },
+        {
+            "sentence": "A kitegeeza scratch.",
+            "start_time": 27.283,
+            "end_time": 28.781,
+            "duration_seconds": 1.498
+        },
+        {
+            "sentence": "A1 scratch ntono.",
+            "start_time": 28.781,
+            "end_time": 30.232,
+            "duration_seconds": 1.451
+        },
+        {
+            "sentence": "A2 scratch eya normal.",
+            "start_time": 30.232,
+            "end_time": 32.159,
+            "duration_seconds": 1.927
+        },
+        {
+            "sentence": "A3 scratch ennene.",
+            "start_time": 32.159,
+            "end_time": 33.831,
+            "duration_seconds": 1.672
+        },
+        {
+            "sentence": "U kitegeeza dent.",
+            "start_time": 33.831,
+            "end_time": 35.248,
+            "duration_seconds": 1.417
+        },
+        {
+            "sentence": "U1 dent ntono.",
+            "start_time": 35.248,
+            "end_time": 36.653,
+            "duration_seconds": 1.405
+        },
+        {
+            "sentence": "U2 dent eya medium.",
+            "start_time": 36.653,
+            "end_time": 38.243,
+            "duration_seconds": 1.59
+        },
+        {
+            "sentence": "U3 dent ennene.",
+            "start_time": 38.243,
+            "end_time": 39.543,
+            "duration_seconds": 1.3
+        },
+        {
+            "sentence": "B kitegeeza dent nga eriko scratch.",
+            "start_time": 39.543,
+            "end_time": 41.993,
+            "duration_seconds": 2.45
+        },
+        {
+            "sentence": "Emirundi mingi kino kitegeeza nti waliwo panel work era kisobola okubaawo repaint.",
+            "start_time": 41.993,
+            "end_time": 47.45,
+            "duration_seconds": 5.457
+        },
+        {
+            "sentence": "W kitegeeza wave, alama za repair, oba paint etali straight.",
+            "start_time": 47.45,
+            "end_time": 51.595,
+            "duration_seconds": 4.145
+        },
+        {
+            "sentence": "Kino kikulu nnyo.",
+            "start_time": 51.595,
+            "end_time": 52.907,
+            "duration_seconds": 1.312
+        },
+        {
+            "sentence": "Emirundi mingi W elaga repair ya dda oba texture ya repaint.",
+            "start_time": 52.907,
+            "end_time": 57.04,
+            "duration_seconds": 4.133
+        },
+        {
+            "sentence": "W1 light.",
+            "start_time": 57.04,
+            "end_time": 58.271,
+            "duration_seconds": 1.231
+        },
+        {
+            "sentence": "W2 erabika.",
+            "start_time": 58.271,
+            "end_time": 59.803,
+            "duration_seconds": 1.532
+        },
+        {
+            "sentence": "W3 obvious nnyo.",
+            "start_time": 59.803,
+            "end_time": 61.58,
+            "duration_seconds": 1.777
+        },
+        {
+            "sentence": "S kitegeeza rust.",
+            "start_time": 61.58,
+            "end_time": 63.251,
+            "duration_seconds": 1.671
+        },
+        {
+            "sentence": "C kitegeeza corrosion, okwoza kw’ekyuma.",
+            "start_time": 63.251,
+            "end_time": 66.224,
+            "duration_seconds": 2.973
+        },
+        {
+            "sentence": "Mu guides nyingi, C batwala nga serious okusinga rust eya bulijjo.",
+            "start_time": 66.224,
+            "end_time": 70.833,
+            "duration_seconds": 4.609
+        },
+        {
+            "sentence": "X ne XX ze signs za replacement.",
+            "start_time": 70.833,
+            "end_time": 73.608,
+            "duration_seconds": 2.775
+        },
+        {
+            "sentence": "X kitegeeza nti ekitundu kyetaaga kubaddamu.",
+            "start_time": 73.608,
+            "end_time": 77.276,
+            "duration_seconds": 3.668
+        },
+        {
+            "sentence": "XX kitegeeza nti kyaddamu okukyusibwa dda.",
+            "start_time": 77.276,
+            "end_time": 80.945,
+            "duration_seconds": 3.669
+        },
+        {
+            "sentence": "Y kitegeeza crack oba tear.",
+            "start_time": 80.945,
+            "end_time": 83.163,
+            "duration_seconds": 2.218
+        },
+        {
+            "sentence": "Kino kirabika nnyo ku bumpers, lips, skirts, ne plastics.",
+            "start_time": 83.163,
+            "end_time": 87.644,
+            "duration_seconds": 4.481
+        },
+        {
+            "sentence": "Era waliwo extra codes osobola okulaba.",
+            "start_time": 87.644,
+            "end_time": 90.767,
+            "duration_seconds": 3.123
+        },
+        {
+            "sentence": "Zino za advanced naye za maanyi nnyo.",
+            "start_time": 90.767,
+            "end_time": 93.577,
+            "duration_seconds": 2.81
+        },
+        {
+            "sentence": "P kitegeeza paint issue nga peel oba fade.",
+            "start_time": 93.577,
+            "end_time": 96.851,
+            "duration_seconds": 3.274
+        },
+        {
+            "sentence": "G kitegeeza chips, emirundi mingi ku glass.",
+            "start_time": 96.851,
+            "end_time": 100.229,
+            "duration_seconds": 3.378
+        },
+        {
+            "sentence": "H kitegeeza discoloration, langi okukyuka.",
+            "start_time": 100.229,
+            "end_time": 103.828,
+            "duration_seconds": 3.599
+        },
+        {
+            "sentence": "L kitegeeza shifted, panel alignment etali bulungi.",
+            "start_time": 103.828,
+            "end_time": 107.752,
+            "duration_seconds": 3.924
+        },
+        {
+            "sentence": "O kitegeeza pushed in, nga kibonyeezeddwa munda.",
+            "start_time": 107.752,
+            "end_time": 110.806,
+            "duration_seconds": 3.054
+        },
+        {
+            "sentence": "BP kitegeeza dent eyaddamu okolebwa nga eriko paint blemish, era emirundi mingi kiwandiikibwa mu comments.",
+            "start_time": 110.806,
+            "end_time": 117.528,
+            "duration_seconds": 6.722
+        },
+        {
+            "sentence": "Kaakano quiz entono.",
+            "start_time": 117.528,
+            "end_time": 119.084,
+            "duration_seconds": 1.556
+        },
+        {
+            "sentence": "Bw’olaba akabonero X ku kitundu kya headlight, kitegeeza ki?",
+            "start_time": 119.084,
+            "end_time": 123.647,
+            "duration_seconds": 4.563
+        },
+        {
+            "sentence": "Kitegeeza nti replacement yeetaagisa.",
+            "start_time": 123.647,
+            "end_time": 126.839,
+            "duration_seconds": 3.192
+        },
+        {
+            "sentence": "Si maybe.",
+            "start_time": 126.839,
+            "end_time": 127.896,
+            "duration_seconds": 1.057
+        },
+        {
+            "sentence": "Replacement.",
+            "start_time": 127.896,
+            "end_time": 129.219,
+            "duration_seconds": 1.323
+        },
+        {
+            "sentence": "",
+            "start_time": 129.219,
+            "end_time": 129.382,
+            "duration_seconds": 0.163
+        }
+    ]
+}

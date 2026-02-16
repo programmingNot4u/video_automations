@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 12,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_12_assets\\asset_00.png",
+    "contextual_rationale": "Here's the visual breakdown of your script, with each beat represented by a 3D isometric asset:\n\n**Beat 1: Overall Grade**\nA stylized, glossy 3D isometric representation of a car auction sheet with a prominent, highlighted \"Overall Grade\" section. The section should clearly stand out, perhaps with a soft blue glow, indicating its importance. The rest of the sheet can be a muted gray.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 12,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_12_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Interior/Exterior Letters**\nA 3D isometric render of a car auction sheet, focusing on the \"Interior/Exterior\" sections. These sections should be highlighted with the soft blue accent, perhaps showing abstract letter placeholders to represent the grades without using actual text.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 12,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_12_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: Damage Map**\nA clean, 3D isometric infographic of a car auction sheet with the \"Damage Map\" section prominently featured. This section should display abstract symbols (like small circles or squares) in soft blue, representing different types of damage (W, X/XX, S/C) and their locations on a simplified car outline.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 12,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_12_assets\\asset_03.png",
+    "contextual_rationale": "**Beat 4: Inspector Notes**\nA 3D isometric render of an auction sheet, highlighting the \"Inspector Notes\" section. This area should be represented by abstract lines of varying lengths in soft blue, suggesting text without actually displaying any, emphasizing the idea of reviewing notes.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 12,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_12_assets\\asset_04.png",
+    "contextual_rationale": "**Beat 5: Photos**\nA 3D isometric composition showing a car auction sheet with a highlighted \"Damage Map\" section (as in Beat 3) next to a stylized, glossy 3D isometric representation of a smartphone or tablet displaying a car image. The soft blue accent should connect the map on the sheet to the image on the device, symbolizing comparison.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_1_assets\\asset_00.png",
+    "contextual_rationale": "Here are the visual beats for your video script, rendered in the specified 3D isometric style:\n\n1.  A stylized 3D map showing a connection line between Japan and Uganda, with a 3D car icon moving along the line.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 1,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_1_assets\\asset_01.png",
+    "contextual_rationale": "2.  A 3D \"Auction Sheet\" document floating, with a glowing \"4.5\" grade prominently displayed.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 1,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_1_assets\\asset_02.png",
+    "contextual_rationale": "3.  A happy 3D character giving a \"Thumbs Up\" gesture, representing \"Perfect.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 1,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_1_assets\\asset_03.png",
+    "contextual_rationale": "4.  A 3D car model with an \"X-ray\" or cutaway view, revealing hidden problems like red zones for repaint, dents, and rust under the surface.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 1,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_1_assets\\asset_04.png",
+    "contextual_rationale": "5.  A dramatic \"Warning\" or \"Stop\" 3D icon.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "scene": 9,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_9_assets\\asset_00.png",
+    "contextual_rationale": "Here's the breakdown of your script into visual beats, with an image generated for each:\n\n**Beat 1: Pattern over single mark**\nVisual: A single car door panel with a small, isolated \"W2\" mark, contrasted with a car body showing \"W2\" marks across multiple panels, illustrating the difference between an isolated mark and a widespread pattern.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 9,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_9_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Rust and corrosion (S or C)**\nVisual: A close-up, isometric view of a car's wheel arch and underbody, highlighting areas where \"S\" or \"C\" marks might appear, indicating rust or corrosion. The rust should be subtly depicted as a spreading issue.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 9,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_9_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: Normal wear and tear (A2 and U2)**\nVisual: An isometric view of a car with various small, scattered \"A2\" (scratches) and \"U2\" (dents) marks across its body, representing typical wear and tear of a used car.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 9,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_9_assets\\asset_03.png",
+    "contextual_rationale": "**Beat 4: Major damage (X or XX)**\nVisual: An isometric view of a car with prominent \"X\" or \"XX\" marks on large sections, like a crumpled fender or a significantly damaged door, indicating major repair or replacement. The damaged areas should be clearly visible.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

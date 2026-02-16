@@ -1,0 +1,106 @@
+[
+  {
+    "scene": 5,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_5_assets\\asset_00.png",
+    "contextual_rationale": "Okay, I've analyzed the script and will break it down into visual beats, generating a distinct 3D isometric asset for each, adhering to all your style constraints.\n\nHere's the first visual beat:\n\"Ukifungua auction sheet, scan kwa order hii.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_5_assets\\asset_01.png",
+    "contextual_rationale": "Here's the visual for \"Overall grade, mara nyingi iko juu kulia.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_5_assets\\asset_02.png",
+    "contextual_rationale": "Here's the visual for \"Herufi za interior na exterior.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_5_assets\\asset_03.png",
+    "contextual_rationale": "Here's the visual for \"Damage map, ule mchoro wa gari ulioko chini.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_5_assets\\asset_04.png",
+    "contextual_rationale": "Here's the visual for \"Inspector notes, hapa ndipo deal-breakers huwa wanajificha.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_05",
+    "filename": "asset_05.png",
+    "filepath": "scene_5_assets\\asset_05.png",
+    "contextual_rationale": "Here's the visual for \"Halafu photos, je kila kitu kina-match?\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_06",
+    "filename": "asset_06.png",
+    "filepath": "scene_5_assets\\asset_06.png",
+    "contextual_rationale": "Here's the visual for \"Kama grade, map, notes na photos vyote vina-agree, poa.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 5,
+    "asset_id": "asset_07",
+    "filename": "asset_07.png",
+    "filepath": "scene_5_assets\\asset_07.png",
+    "contextual_rationale": "Here's the visual for \"Kama havikubaliani, hapo ndipo buyers wanategwa.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

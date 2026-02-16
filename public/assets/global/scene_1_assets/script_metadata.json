@@ -1,0 +1,36 @@
+{
+    "scene": 1,
+    "total_duration": 22.895,
+    "sentences": [
+        {
+            "sentence": "Bw’oba oli mu Uganda era oteekateeka okugula mmotoka",
+            "start_time": 0.0,
+            "end_time": 4.946,
+            "duration_seconds": 4.946
+        },
+        {
+            "sentence": "ekozeseddwa okuva Japan… n’olabako auction sheet egamba “Grade 4.",
+            "start_time": 4.946,
+            "end_time": 9.892,
+            "duration_seconds": 4.946
+        },
+        {
+            "sentence": "5” n’ogamba, “Eri perfect”… naye mmotoka bwe yatuuka n’ogisanga",
+            "start_time": 9.892,
+            "end_time": 16.3355,
+            "duration_seconds": 6.444
+        },
+        {
+            "sentence": "ekoleddwa repaint, erina dents, ewunya, oba erina rust eyekweka—video eno ya ggwe.",
+            "start_time": 16.3355,
+            "end_time": 22.779,
+            "duration_seconds": 6.444
+        },
+        {
+            "sentence": "",
+            "start_time": 22.779,
+            "end_time": 22.895,
+            "duration_seconds": 0.116
+        }
+    ]
+}

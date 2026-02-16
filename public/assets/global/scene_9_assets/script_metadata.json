@@ -1,0 +1,72 @@
+{
+    "scene": 9,
+    "total_duration": 42.353,
+    "sentences": [
+        {
+            "sentence": "Hii ndiyo pro-level thinking.",
+            "start_time": 0.0,
+            "end_time": 1.869,
+            "duration_seconds": 1.869
+        },
+        {
+            "sentence": "Pattern ni muhimu zaidi kuliko mark moja.",
+            "start_time": 1.869,
+            "end_time": 4.969,
+            "duration_seconds": 3.1
+        },
+        {
+            "sentence": "W2 moja kwenye door moja inaweza kuwa repaint ya kawaida tu.",
+            "start_time": 4.969,
+            "end_time": 9.474,
+            "duration_seconds": 4.505
+        },
+        {
+            "sentence": "Lakini W2 kwenye panels tatu au nne inaonyesha paintwork pana zaidi.",
+            "start_time": 9.474,
+            "end_time": 14.745,
+            "duration_seconds": 5.271
+        },
+        {
+            "sentence": "Sio lazima iwe mbaya, lakini inabadilisha value na expectations.",
+            "start_time": 14.745,
+            "end_time": 19.992,
+            "duration_seconds": 5.247
+        },
+        {
+            "sentence": "Ukiona S au C karibu na wheel arches au kwenye underbody notes, zingatia sana.",
+            "start_time": 19.992,
+            "end_time": 25.612,
+            "duration_seconds": 5.62
+        },
+        {
+            "sentence": "Rust na corrosion zinategemea location, na zikianza kusambaa zinakuwa gharama kubwa sana.",
+            "start_time": 25.612,
+            "end_time": 31.266,
+            "duration_seconds": 5.654
+        },
+        {
+            "sentence": "A2 na U2 nyingi kila mahali?",
+            "start_time": 31.266,
+            "end_time": 33.785,
+            "duration_seconds": 2.519
+        },
+        {
+            "sentence": "Hiyo ni used car life ya kawaida.",
+            "start_time": 33.785,
+            "end_time": 36.211,
+            "duration_seconds": 2.426
+        },
+        {
+            "sentence": "Ukiona X au XX kwenye maeneo makubwa, punguza speed na chunguza story vizuri.",
+            "start_time": 36.211,
+            "end_time": 42.225,
+            "duration_seconds": 6.014
+        },
+        {
+            "sentence": "",
+            "start_time": 42.225,
+            "end_time": 42.353,
+            "duration_seconds": 0.128
+        }
+    ]
+}

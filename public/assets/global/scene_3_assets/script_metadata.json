@@ -1,0 +1,42 @@
+{
+    "scene": 3,
+    "total_duration": 28.282,
+    "sentences": [
+        {
+            "sentence": "Mu ddakiika 10 eziddako, ojja kutegeera: buli grade—okuva ku S ne 6 okutuuka ku 0 ne triple-star, codes za",
+            "start_time": 0.0,
+            "end_time": 8.725,
+            "duration_seconds": 8.725
+        },
+        {
+            "sentence": "damage map nga A1, U2, W2, X, XX, S, C, era n’amakulu amatuufu abantu bangi gebasubwa: Grade + Map + Notes wamu.",
+            "start_time": 8.725,
+            "end_time": 17.45,
+            "duration_seconds": 8.725
+        },
+        {
+            "sentence": "GRADE + MAP + NOTES = ENNTEREEZA ENTUUFU\nAte ku nkomerero, nja kukuwa",
+            "start_time": 17.45,
+            "end_time": 22.448,
+            "duration_seconds": 4.998
+        },
+        {
+            "sentence": "checklist ya seconds 60 gy’oyinza okukozesa buli mulundi nga tonnasasula.",
+            "start_time": 22.448,
+            "end_time": 27.446,
+            "duration_seconds": 4.998
+        },
+        {
+            "sentence": "Tugende.",
+            "start_time": 27.446,
+            "end_time": 28.142,
+            "duration_seconds": 0.696
+        },
+        {
+            "sentence": "",
+            "start_time": 28.142,
+            "end_time": 28.282,
+            "duration_seconds": 0.14
+        }
+    ]
+}

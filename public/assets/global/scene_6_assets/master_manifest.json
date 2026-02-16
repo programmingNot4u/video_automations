@@ -1,0 +1,132 @@
+[
+  {
+    "scene": 6,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_6_assets\\asset_00.png",
+    "contextual_rationale": "Here's the breakdown of your script into visual beats, with an image for each:\n\n**Beat 1: Introduction to Grades**\n*Visual:* A stylized, clean infographic showing a spectrum or scale with different grade levels (e.g., S, 6, 5, 4.5, etc.) represented by abstract blocks or icons, hinting at a progression from \"new\" to \"used.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_6_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Grade S - Near New**\n*Visual:* A pristine, glossy 3D isometric car (generic sedan) on a pedestal, spotlit, looking absolutely perfect, almost glowing. Represents \"showroom condition.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_6_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: Grade 6 - Like New**\n*Visual:* A 3D isometric car, very similar to Grade S, but perhaps with a subtle, almost imperceptible hint of a single, tiny, unnoticeable imperfection (e.g., a microscopic dust particle on the surface, not a scratch). Still looks incredibly clean.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_6_assets\\asset_03.png",
+    "contextual_rationale": "**Beat 4: Grade 5 - Very Good Condition**\n*Visual:* A 3D isometric car with a few very minor, almost unnoticeable cosmetic marks, like tiny, faint smudges or a single, small, soft scratch that's barely visible.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_6_assets\\asset_04.png",
+    "contextual_rationale": "**Beat 5: Grade 4.5 - The Sweet Spot (with a trap)**\n*Visual:* A 3D isometric car that looks very clean at first glance. Then, a subtle, transparent overlay or highlight appears over a small section of the car, indicating a \"repaint\" area, perhaps with a faint outline or a slightly different sheen. This highlights the \"trap.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_05",
+    "filename": "asset_05.png",
+    "filepath": "scene_6_assets\\asset_05.png",
+    "contextual_rationale": "**Beat 6: Grade 4 - Above Average**\n*Visual:* A 3D isometric car with several small, distinct imperfections: a few small dents (subtle depressions), some fine scratches, and perhaps a couple of very small, faint touch-up spots that are visible upon closer inspection.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_06",
+    "filename": "asset_06.png",
+    "filepath": "scene_6_assets\\asset_06.png",
+    "contextual_rationale": "**Beat 7: Grade 3.5 - Normal Used Car Zone**\n*Visual:* A 3D isometric car with more noticeable wear. Several visible scratches, a few small dents, and a clear indication of interior wear (e.g., a slightly worn seat texture or a faded dashboard area, subtly highlighted).",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_07",
+    "filename": "asset_07.png",
+    "filepath": "scene_6_assets\\asset_07.png",
+    "contextual_rationale": "**Beat 8: Grade 3 - Rougher Condition**\n*Visual:* A 3D isometric car with significant, clearly visible damage. Multiple prominent scratches, larger dents, and more pronounced interior wear. The car still looks functional but clearly \"used.\"",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_08",
+    "filename": "asset_08.png",
+    "filepath": "scene_6_assets\\asset_08.png",
+    "contextual_rationale": "**Beat 9: Grade 2 to 2.5 - Serious Issues**\n*Visual:* A 3D isometric car with clear signs of significant damage or neglect. This could include a crumpled fender, a missing bumper, visible rust spots, or a general \"dilapidated\" appearance.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 6,
+    "asset_id": "asset_09",
+    "filename": "asset_09.png",
+    "filepath": "scene_6_assets\\asset_09.png",
+    "contextual_rationale": "**Beat 10: Grade 1 - Modified or Special Cases**\n*Visual:* A 3D isometric car with subtle but distinct modifications. This could be a slightly larger exhaust pipe, a non-standard spoiler, or a hint of a different engine visible through a transparent hood. The modifications should look clean and intentional, not damaged.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

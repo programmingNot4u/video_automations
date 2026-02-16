@@ -1,0 +1,36 @@
+{
+    "scene": 2,
+    "total_duration": 25.17,
+    "sentences": [
+        {
+            "sentence": "Ndani ya dakika 10 zijazo, utaelewa: kila grade—kuanzia S na 6 mpaka 0 na triple-star, codes za damage",
+            "start_time": 0.0,
+            "end_time": 8.609,
+            "duration_seconds": 8.609
+        },
+        {
+            "sentence": "map kama A1, U2, W2, X, XX, S, C, na ile maana halisi watu wengi hukosa: Grade + Map + Notes kwa pamoja.",
+            "start_time": 8.609,
+            "end_time": 17.218,
+            "duration_seconds": 8.609
+        },
+        {
+            "sentence": "GRADE + MAP + NOTES = HALI HALISI\n Na mwisho nitakupa checklist ya sekunde 60 unayotumia kila mara.",
+            "start_time": 17.218,
+            "end_time": 24.404,
+            "duration_seconds": 7.186
+        },
+        {
+            "sentence": "Twende.",
+            "start_time": 24.404,
+            "end_time": 24.996,
+            "duration_seconds": 0.592
+        },
+        {
+            "sentence": "",
+            "start_time": 24.996,
+            "end_time": 25.17,
+            "duration_seconds": 0.174
+        }
+    ]
+}

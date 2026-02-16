@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 2,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_2_assets\\asset_00.png",
+    "contextual_rationale": "Haya, twende! Hii hapa breakdown ya script yako na visuals zinazoendana nayo, zote zikiwa katika mtindo wa 3D isometric, glossy, na safi kama vile bidhaa za Apple.\n\nKwanza, tunaanza na muunganisho wa kimataifa:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 2,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_2_assets\\asset_01.png",
+    "contextual_rationale": "Kisha, tunahamia kwenye kiini cha tathmini ya gari:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 2,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_2_assets\\asset_02.png",
+    "contextual_rationale": ", tunawakilisha ubora wa hali ya juu:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 2,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_2_assets\\asset_03.png",
+    "contextual_rationale": "Sasa, tunachunguza matatizo yaliyofichwa:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 2,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_2_assets\\asset_04.png",
+    "contextual_rationale": "Na mwisho, tunatoa onyo muhimu:",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

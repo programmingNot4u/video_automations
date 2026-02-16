@@ -1,0 +1,60 @@
+{
+    "scene": 11,
+    "total_duration": 40.077,
+    "sentences": [
+        {
+            "sentence": "Buyers abasinga batunuulira grade… naye inspector notes ze ziri mu mazima.",
+            "start_time": 0.0,
+            "end_time": 5.886,
+            "duration_seconds": 5.886
+        },
+        {
+            "sentence": "Notes zisobola okwogera ku: ewunya ya sigala, water signs, warning lights, oil leaks,",
+            "start_time": 5.886,
+            "end_time": 13.536999999999999,
+            "duration_seconds": 7.651
+        },
+        {
+            "sentence": "amaloboozi agatali kawaida, parts ezibuliddwa, repairs eza dda—ebintu ebikyusa decision yo amangu.",
+            "start_time": 13.536999999999999,
+            "end_time": 21.188,
+            "duration_seconds": 7.651
+        },
+        {
+            "sentence": "Era kubanga grading eyinza okwawukana, translation ya mugaso nnyo.",
+            "start_time": 21.188,
+            "end_time": 25.507,
+            "duration_seconds": 4.319
+        },
+        {
+            "sentence": "Bw’otayinza kusoma notes, okuba ogula nga muzibe.",
+            "start_time": 25.507,
+            "end_time": 29.071,
+            "duration_seconds": 3.564
+        },
+        {
+            "sentence": "“Tafsiriza notes buli kaseera.",
+            "start_time": 29.071,
+            "end_time": 31.277,
+            "duration_seconds": 2.206
+        },
+        {
+            "sentence": "”\n\nBonus (mu bwangu): sheets endala ziba ne mileage",
+            "start_time": 31.277,
+            "end_time": 35.596000000000004,
+            "duration_seconds": 4.319
+        },
+        {
+            "sentence": "notes—bw’olina ekirabika nga si kawaida, double-check mileage history bulungi.",
+            "start_time": 35.596000000000004,
+            "end_time": 39.915,
+            "duration_seconds": 4.319
+        },
+        {
+            "sentence": "",
+            "start_time": 39.915,
+            "end_time": 40.077,
+            "duration_seconds": 0.162
+        }
+    ]
+}

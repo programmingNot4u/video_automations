@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 7,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_7_assets\\asset_00.png",
+    "contextual_rationale": "Here's the breakdown of your script into visual beats, with an image generated for each:\n\n**Beat 1: Introduction to Interior/Exterior Grades**\nVisual: A clean, glossy 3D isometric representation of the letters A, B, C, D, E arranged in a descending order of quality, perhaps on a subtle gradient background. Each letter could have a slightly different visual cue to indicate its grade, e.g., 'A' being pristine and glowing, 'E' being a bit worn or dull.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 7,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_7_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Grade A - Like New**\nVisual: A pristine, glossy 3D isometric car interior, looking absolutely brand new, perhaps with a soft glow.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 7,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_7_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: Grade B - Minor Wear**\nVisual: A 3D isometric car interior with very subtle, almost unnoticeable signs of minor wear, like a slight crease on a seat.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 7,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_7_assets\\asset_03.png",
+    "contextual_rationale": "**Beat 4: Grade C - Normal Wear**\nVisual: A 3D isometric car interior showing visible, but normal, signs of use. Perhaps slightly faded areas or minor scuffs.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 7,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_7_assets\\asset_04.png",
+    "contextual_rationale": "**Beat 5: Grade D - Significant Wear**\nVisual: A 3D isometric car interior with noticeable stains, tears, and perhaps a subtle visual cue for a strong odor (e.g., faint wavy lines emanating from a seat).",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 7,
+    "asset_id": "asset_05",
+    "filename": "asset_05.png",
+    "filepath": "scene_7_assets\\asset_05.png",
+    "contextual_rationale": "**Beat 6: Grade E - Very Poor Condition**\nVisual: A heavily damaged 3D isometric car interior, with significant tears, missing parts, and extreme dirt/stains, clearly indicating it needs major work.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

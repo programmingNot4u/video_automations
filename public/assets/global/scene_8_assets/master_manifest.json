@@ -1,0 +1,132 @@
+[
+  {
+    "scene": 8,
+    "asset_id": "asset_00",
+    "filename": "asset_00.png",
+    "filepath": "scene_8_assets\\asset_00.png",
+    "contextual_rationale": "Here's a breakdown of your script into visual beats, with an image for each:\n\n**Beat 1: Damage Map Introduction**\nVisual: A clean, minimalist 3D isometric representation of a car's outline, with a subtle grid or segmented areas, highlighting a small, designated \"damage map\" section.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_01",
+    "filename": "asset_01.png",
+    "filepath": "scene_8_assets\\asset_01.png",
+    "contextual_rationale": "**Beat 2: Code System Explained (Letter & Number)**\nVisual: Two distinct, floating 3D isometric blocks. One block has a subtle \"A\" shape (representing a letter), and the other has a \"1\" shape (representing a number), connected by a subtle line or glow, indicating their relationship.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_02",
+    "filename": "asset_02.png",
+    "filepath": "scene_8_assets\\asset_02.png",
+    "contextual_rationale": "**Beat 3: Severity Scale (1 to Larger Number)**\nVisual: A series of three small, identical 3D isometric blocks arranged in an ascending line. The first block has a subtle \"1\" shape, the second a \"2\", and the third a \"3\", with the \"3\" block appearing slightly larger or more intensely lit to convey increasing severity.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_03",
+    "filename": "asset_03.png",
+    "filepath": "scene_8_assets\\asset_03.png",
+    "contextual_rationale": "**Beat 4: Core Codes Introduction**\nVisual: A single, prominent 3D isometric block with a subtle glow, representing the importance of \"core codes.\" It could have a subtle, abstract pattern suggesting \"codes\" without being actual text.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_04",
+    "filename": "asset_04.png",
+    "filepath": "scene_8_assets\\asset_04.png",
+    "contextual_rationale": "**Beat 5: A - Scratch (A1, A2, A3)**\nVisual: A close-up 3D isometric view of a pristine car panel surface. Three distinct, subtle scratch marks appear sequentially: a very faint one (A1), a more visible one (A2), and a pronounced one (A3), demonstrating increasing severity.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_05",
+    "filename": "asset_05.png",
+    "filepath": "scene_8_assets\\asset_05.png",
+    "contextual_rationale": "**Beat 6: U - Dent (U1, U2, U3)**\nVisual: A close-up 3D isometric view of a pristine car panel surface. Three distinct, subtle dents appear sequentially: a very shallow one (U1), a more noticeable one (U2), and a deeper, more pronounced one (U3), demonstrating increasing severity.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_06",
+    "filename": "asset_06.png",
+    "filepath": "scene_8_assets\\asset_06.png",
+    "contextual_rationale": "**Beat 7: B - Dent & Scratch (Panel Work/Repaint)**\nVisual: A 3D isometric view of a car panel with a combination of a noticeable dent and a prominent scratch, subtly highlighted with a soft blue glow, suggesting the need for repair and potential repaint.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_07",
+    "filename": "asset_07.png",
+    "filepath": "scene_8_assets\\asset_07.png",
+    "contextual_rationale": "**Beat 8: W - Wave/Repair Marks (W1, W2, W3)**\nVisual: A close-up 3D isometric view of a car panel surface. Three distinct areas show subtle \"wave\" or unevenness in the surface, increasing in prominence: barely visible (W1), clearly noticeable (W2), and very obvious (W3), indicating repair or repaint texture.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_08",
+    "filename": "asset_08.png",
+    "filepath": "scene_8_assets\\asset_08.png",
+    "contextual_rationale": "**Beat 9: S - Rust & C - Corrosion**\nVisual: Two distinct 3D isometric representations. One shows a subtle, reddish-brown patch (rust) on a metallic surface. The other shows a more severe, pitted, and degraded area (corrosion), with a subtle blue glow around the corrosion to emphasize its seriousness.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  },
+  {
+    "scene": 8,
+    "asset_id": "asset_09",
+    "filename": "asset_09.png",
+    "filepath": "scene_8_assets\\asset_09.png",
+    "contextual_rationale": "**Beat 10: X & XX - Replacement**\nVisual: Two distinct 3D isometric blocks. One block has a subtle \"X\" shape, with an arrow pointing away from it, indicating removal. The second block has a subtle \"XX\" shape, with an arrow pointing towards it, indicating a new part being installed.",
+    "style_tags": [
+      "2d",
+      "flat",
+      "infographic",
+      "no_text"
+    ]
+  }
+]

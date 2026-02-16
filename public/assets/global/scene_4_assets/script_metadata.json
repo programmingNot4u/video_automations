@@ -1,0 +1,48 @@
+{
+    "scene": 4,
+    "total_duration": 28.607,
+    "sentences": [
+        {
+            "sentence": "Auction sheet ya Japan ye report y’okukebera ekoleddwa auction house.",
+            "start_time": 0.0,
+            "end_time": 4.54,
+            "duration_seconds": 4.54
+        },
+        {
+            "sentence": "Egattako mu bufunze condition y’emmotoka gy’olabako, rating y’omu",
+            "start_time": 4.54,
+            "end_time": 9.178,
+            "duration_seconds": 4.638
+        },
+        {
+            "sentence": "ndani ne ku bweru, diagram ya damage, n’ebiwandiiko bya inspector.",
+            "start_time": 9.178,
+            "end_time": 13.816,
+            "duration_seconds": 4.638
+        },
+        {
+            "sentence": "Naye kino kye kikulu: formats za auction ziba za",
+            "start_time": 13.816,
+            "end_time": 18.2565,
+            "duration_seconds": 4.44
+        },
+        {
+            "sentence": "njawulo, era grading esobola okwawukana katono mu auction groups.",
+            "start_time": 18.2565,
+            "end_time": 22.697,
+            "duration_seconds": 4.441
+        },
+        {
+            "sentence": "Kale, sheet ogiteeke nga clue erongoseddwa, si guarantee ya magic.",
+            "start_time": 22.697,
+            "end_time": 28.421,
+            "duration_seconds": 5.724
+        },
+        {
+            "sentence": "",
+            "start_time": 28.421,
+            "end_time": 28.607,
+            "duration_seconds": 0.186
+        }
+    ]
+}

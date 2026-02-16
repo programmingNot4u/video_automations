@@ -1,0 +1,66 @@
+{
+    "scene": 5,
+    "total_duration": 34.969,
+    "sentences": [
+        {
+            "sentence": "Sasa tu-break down overall grades, kawaida zinamaanisha nini kwenye maisha halisi.",
+            "start_time": 0.0,
+            "end_time": 6.513,
+            "duration_seconds": 6.513
+        },
+        {
+            "sentence": "Grade S ni karibu mpya.",
+            "start_time": 6.513,
+            "end_time": 8.777,
+            "duration_seconds": 2.264
+        },
+        {
+            "sentence": "Mara nyingi registration ni ya hivi karibuni na gari ni clean sana.",
+            "start_time": 8.777,
+            "end_time": 13.224,
+            "duration_seconds": 4.447
+        },
+        {
+            "sentence": "Fikiria karibu showroom.",
+            "start_time": 13.224,
+            "end_time": 15.081,
+            "duration_seconds": 1.857
+        },
+        {
+            "sentence": "Grade 6, kwa systems nyingi, ni kama mpya.",
+            "start_time": 15.081,
+            "end_time": 19.411,
+            "duration_seconds": 4.33
+        },
+        {
+            "sentence": "Clean sana, wear ni kidogo sana, na mara nyingi mileage iko chini.",
+            "start_time": 19.411,
+            "end_time": 24.52,
+            "duration_seconds": 5.109
+        },
+        {
+            "sentence": "Grade 5 inaonyesha hali nzuri sana.",
+            "start_time": 24.52,
+            "end_time": 27.852,
+            "duration_seconds": 3.332
+        },
+        {
+            "sentence": "Sio perfect, lakini karibu.",
+            "start_time": 27.852,
+            "end_time": 30.661,
+            "duration_seconds": 2.809
+        },
+        {
+            "sentence": "Inaweza kuwa na alama ndogo ndogo.",
+            "start_time": 30.661,
+            "end_time": 34.876,
+            "duration_seconds": 4.215
+        },
+        {
+            "sentence": "",
+            "start_time": 34.876,
+            "end_time": 34.969,
+            "duration_seconds": 0.093
+        }
+    ]
+}
